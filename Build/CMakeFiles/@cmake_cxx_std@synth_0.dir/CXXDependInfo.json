@@ -1,0 +1,58 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "GNU",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : 
+	{
+		"CMakeFiles/@cmake_cxx_std@synth_0.dir/70b2301d7307.bmi" : 
+		{
+			"bmi-only" : true,
+			"compile-features" : 
+			[
+				"cxx_std_20",
+				"cxx_std_17"
+			],
+			"compile-options" : [],
+			"definitions" : [],
+			"destination" : null,
+			"include-directories" : [],
+			"name" : "CXX_MODULES",
+			"relative-directory" : "msys64/ucrt64/include/c++/16.2.0/bits",
+			"source" : "C:/msys64/ucrt64/include/c++/16.2.0/bits/std.cc",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/@cmake_cxx_std@synth_0.dir/f6733e1179a8.bmi" : 
+		{
+			"bmi-only" : true,
+			"compile-features" : 
+			[
+				"cxx_std_20",
+				"cxx_std_17"
+			],
+			"compile-options" : [],
+			"definitions" : [],
+			"destination" : null,
+			"include-directories" : [],
+			"name" : "CXX_MODULES",
+			"relative-directory" : "msys64/ucrt64/include/c++/16.2.0/bits",
+			"source" : "C:/msys64/ucrt64/include/c++/16.2.0/bits/std.compat.cc",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		}
+	},
+	"database-info" : null,
+	"dir-cur-bld" : "C:/Other/cpp/Bounce/Build",
+	"dir-cur-src" : "C:/Other/cpp/Bounce",
+	"dir-top-bld" : "C:/Other/cpp/Bounce/Build",
+	"dir-top-src" : "C:/Other/cpp/Bounce",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "C:/Other/cpp/Bounce/Build/CMakeFiles/@cmake_cxx_std@synth_0.dir",
+	"sources" : {}
+}

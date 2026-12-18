@@ -1,0 +1,21 @@
+# ninja log v7
+4	1530	8191319947721223	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir	63f7f82503d394d3
+4	1530	8191319947721223	C:/Other/cpp/Bounce/Build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir	63f7f82503d394d3
+1531	57091	8191320502443305	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download	2c9790faac44acbc
+1531	57091	8191320502443305	C:/Other/cpp/Bounce/Build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download	2c9790faac44acbc
+57092	59876	8191320530313261	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update_disconnected	63ba2e5ea85b00f4
+57092	59876	8191320530313261	C:/Other/cpp/Bounce/Build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update_disconnected	63ba2e5ea85b00f4
+59878	61858	8191320549947125	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch_disconnected	fa3eb2ac1eefe5ca
+59878	61858	8191320549947125	C:/Other/cpp/Bounce/Build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch_disconnected	fa3eb2ac1eefe5ca
+61858	64531	8191320577043602	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure	e4a9658210445a00
+61858	64531	8191320577043602	C:/Other/cpp/Bounce/Build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure	e4a9658210445a00
+64532	65989	8191320591854271	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build	c793e44136fd4bd7
+64532	65989	8191320591854271	C:/Other/cpp/Bounce/Build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build	c793e44136fd4bd7
+65989	67395	8191320605385459	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install	a8f1249a7d1eca12
+65989	67395	8191320605385459	C:/Other/cpp/Bounce/Build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install	a8f1249a7d1eca12
+67396	70314	8191320634611366	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test	b293c4a7fe6c0e23
+67396	70314	8191320634611366	C:/Other/cpp/Bounce/Build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test	b293c4a7fe6c0e23
+70315	73944	8191320671145494	CMakeFiles/sfml-populate-complete	926b970d8e409064
+70315	73944	8191320671145494	sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	926b970d8e409064
+70315	73944	8191320671145494	C:/Other/cpp/Bounce/Build/_deps/sfml-subbuild/CMakeFiles/sfml-populate-complete	926b970d8e409064
+70315	73944	8191320671145494	C:/Other/cpp/Bounce/Build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-done	926b970d8e409064

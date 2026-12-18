@@ -1,0 +1,44 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "CMake: Configure",
+            "type": "process",
+            "command": "C:/msys64/ucrt64/bin/cmake.exe",
+            "args": [
+                "-S", "${workspaceFolder}",
+                "-B", "${workspaceFolder}/Build",
+                "-G", "Ninja",
+                "-DCMAKE_BUILD_TYPE=Debug",
+                "-DCMAKE_CXX_COMPILER=C:/msys64/ucrt64/bin/g++.exe",
+                "-DCMAKE_MAKE_PROGRAM=C:/msys64/ucrt64/bin/ninja.exe",
+                "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON"
+            ],
+            "problemMatcher": []
+        },
+        {
+            "label": "CMake: Build",
+            "type": "process",
+            "command": "C:/msys64/ucrt64/bin/cmake.exe",
+            "args": [
+                "--build", "${workspaceFolder}/Build",
+                "--parallel"
+            ],
+            "problemMatcher": ["$gcc"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "CMake: Clean",
+            "type": "process",
+            "command": "C:/msys64/ucrt64/bin/cmake.exe",
+            "args": [
+                "--build", "${workspaceFolder}/Build",
+                "--target", "clean"
+            ],
+            "problemMatcher": []
+        }
+    ]
+}

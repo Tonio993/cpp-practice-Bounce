@@ -1,0 +1,74 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "GNU",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "C:/Other/cpp/Bounce/Build",
+	"dir-cur-src" : "C:/Other/cpp/Bounce",
+	"dir-top-bld" : "C:/Other/cpp/Bounce/Build",
+	"dir-top-src" : "C:/Other/cpp/Bounce",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : 
+	[
+		"C:\\Other\\cpp\\Bounce\\Include",
+		"_deps\\sfml-src\\include"
+	],
+	"language" : "CXX",
+	"linked-target-dirs" : 
+	[
+		"C:/Other/cpp/Bounce/Build/CMakeFiles/@cmake_cxx_std@synth_0.dir"
+	],
+	"module-dir" : "C:/Other/cpp/Bounce/Build/CMakeFiles/Bounce.dir",
+	"sources" : 
+	{
+		"CMakeFiles/Bounce.dir/Source/Audio.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Other/cpp/Bounce/Source/Audio.cpp"
+		},
+		"CMakeFiles/Bounce.dir/Source/Background.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Other/cpp/Bounce/Source/Background.cpp"
+		},
+		"CMakeFiles/Bounce.dir/Source/Ball.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Other/cpp/Bounce/Source/Ball.cpp"
+		},
+		"CMakeFiles/Bounce.dir/Source/Config.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Other/cpp/Bounce/Source/Config.cpp"
+		},
+		"CMakeFiles/Bounce.dir/Source/Game.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Other/cpp/Bounce/Source/Game.cpp"
+		},
+		"CMakeFiles/Bounce.dir/Source/Main.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Other/cpp/Bounce/Source/Main.cpp"
+		},
+		"CMakeFiles/Bounce.dir/Source/Paddle.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Other/cpp/Bounce/Source/Paddle.cpp"
+		},
+		"CMakeFiles/Bounce.dir/Source/Random.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Other/cpp/Bounce/Source/Random.cpp"
+		},
+		"CMakeFiles/Bounce.dir/Source/Stats.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Other/cpp/Bounce/Source/Stats.cpp"
+		}
+	}
+}

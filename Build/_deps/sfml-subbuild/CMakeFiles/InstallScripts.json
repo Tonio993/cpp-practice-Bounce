@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Other/cpp/Bounce/Build/_deps/sfml-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

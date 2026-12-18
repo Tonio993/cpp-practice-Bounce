@@ -1,0 +1,11 @@
+{
+"rules": [
+{
+"primary-output": "CMakeFiles/Bounce.dir/Source/Audio.cpp.o",
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}
