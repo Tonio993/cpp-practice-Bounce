@@ -2,7 +2,7 @@
 #include "Config.h"
 
 Background::Background():
-    shape_({gConfig.windowWidth, gConfig.windowHeight}),
+    shape_({static_cast<float>(gConfig.windowWidth), static_cast<float>(gConfig.windowHeight)}),
     texture_("Content/Background.png")
 {
     shape_.setTexture(&texture_);

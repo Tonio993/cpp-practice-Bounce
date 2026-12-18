@@ -4,7 +4,7 @@
 #include <ranges>
 
 Game::Game():
-    window_(sf::VideoMode({gConfig.windowWidth, gConfig.windowHeight}), "Bounce")
+    window_(sf::VideoMode({static_cast<unsigned>(gConfig.windowWidth), static_cast<unsigned>(gConfig.windowHeight)}), "Bounce")
 {}
 
 bool Game::IsRunning() const
